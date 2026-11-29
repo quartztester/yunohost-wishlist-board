@@ -508,7 +508,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **smokeping** — The Active Monitoring System [upstream](https://github.com/oetiker/SmokePing) · ★1,983 · requested 2023-09-25 · last release 2025-02-19 (1289d gap) `slow-releases` `regular`
 - **SPHINX password storage** — A zero-trust, online next-generation password storage [upstream](https://github.com/stef/zphinx-zerver) · ★12 · requested 2025-03-28 · last release 2025-03-15 (4d gap) `slow-releases` `regular`
 - **Tabby Web Service** — Tabby Web - an SSH/Telnet/Serial client in your browser. [upstream](https://github.com/Eugeny/tabby-web) · ★1,526 · requested 2025-09-17 · last commit 2026-01-01 `regular`
-- **Tahoe-LAFS** — Decentralized cloud storage system [upstream](https://github.com/tahoe-lafs/tahoe-lafs) · ★1,453 · requested 2023-09-25 · last release 2024-11-28 `slow-releases` `regular`
+- **Tahoe-LAFS** — Decentralized cloud storage system [upstream](https://github.com/tahoe-lafs/tahoe-lafs) · ★1,453 · requested 2023-09-25 · last release 2024-11-28 `quiet` `regular`
 - **Terminus** — Web server that allows to manage TRMNL devices running on your own local network or hosted cloud. [upstream](https://github.com/usetrmnl/byos_hanami) · requested 2026-01-31 · last commit 2026-10-30 `regular`
 - **TMate** — Instant Terminal Sharing [upstream](https://github.com/tmate-io/tmate) · ★6,133 · requested 2023-09-25 · last release 2019-11-16 (34d gap) `dormant` `easy`
 - **VPN server** — Create/provide VPNs from your server · requested 2023-09-25 `unknown` `regular`
@@ -535,4 +535,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-11-28 · 477 upstream entries · 0 new this run._
+_Last synced 2026-11-29 · 477 upstream entries · 0 new this run._
