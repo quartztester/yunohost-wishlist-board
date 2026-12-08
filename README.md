@@ -227,7 +227,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Belenios Voting** — Verifiable, lean, trustable online voting system [upstream](https://github.com/glondu/belenios) · ★156 · requested 2023-09-25 · last commit 2026-10-29 `regular`
 - **benevol** — Un lien, ils choisissent leur créneau, c'est fait. [upstream](https://github.com/pvollenweider/benevoles) · ★1 · requested 2026-09-13 · last release 2026-10-22 (5d gap) `regular`
 - **Brinjel** — Logiciel libre de planification et de suivi des cultures en maraichage. [upstream](https://framagit.org/brinjel/brinjel) · requested 2025-04-14 · last commit 2026-10-29 `regular`
-- **bukuserver** — Bookmark manager and personal textual mini-web with browsable front-end on a web server [upstream](https://github.com/jarun/buku) · ★7,245 · requested 2024-03-05 · last release 2025-12-07 (224d gap) `regular`
+- **bukuserver** — Bookmark manager and personal textual mini-web with browsable front-end on a web server [upstream](https://github.com/jarun/buku) · ★7,245 · requested 2024-03-05 · last release 2025-12-07 (224d gap) `slow-releases` `regular`
 - **calrs** — complete solution allowing you to manage appointment booking very simply. [upstream](https://github.com/olivierlambert/calrs) · ★335 · requested 2026-03-27 · last release 2026-10-25 `easy`
 - **Carbure** — Self-hosted household budget app. [upstream](https://github.com/ltoinel/Carbure) · ★32 · requested 2026-10-14 · last release 2026-10-27 (3d gap) `regular`
 - **Cattr** — Time tracking solution [upstream](https://github.com/cattr-app/server-application) · ★104 · requested 2024-01-29 · last release 2026-10-22 (32d gap) `regular`
@@ -535,4 +535,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-06 · 477 upstream entries · 0 new this run._
+_Last synced 2026-12-08 · 477 upstream entries · 0 new this run._
