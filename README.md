@@ -12,6 +12,14 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 ## To categorize
 
+- **cal.rs** — Scheduling that respects your stack. Connect CalDAV, Google Calendar, Microsoft 365 or Exchange. [upstream](https://github.com/olivierlambert/calrs) · requested 2026-12-09 `unknown`  `NEW`
+- **Sharry** — file sharing [upstream](https://github.com/eikek/sharry) · requested 2026-12-09 `unknown`  `NEW`
+- **inkweld** — collaborative writing platform for novelists & worldbuilders [upstream](https://github.com/bobbyquantum/inkweld) · requested 2026-12-09 `unknown`  `NEW`
+- **Matter(.js) Server** — Matter server based on Matter.js, needed for Matter support in Home Assistant [upstream](https://github.com/matter-js/matterjs-server) · requested 2026-12-09 `unknown`  `NEW`
+- **starling** — End-to-end encrypted location sharing [upstream]( https://gitlab.com/Munzzyy/starling) · requested 2026-12-09 `unknown`  `NEW`
+- **Haunt** — Static site generator giving authors the full ability to treat website as an expression. [upstream](https://git.dthompson.us/haunt) · requested 2026-12-09 `unknown`  `NEW`
+- **Netbox** — phpIPAM alternative [upstream](https://github.com/netbox-community/netbox) · requested 2026-12-09 `unknown`  `NEW`
+- **Kittygram** — A privacy-friendly frontend for Instagram [upstream](https://codeberg.org/irelephant/kittygram) · requested 2026-12-09 `unknown`  `NEW`
 - **AirTrail** — Personal flight tracking system [upstream](https://github.com/johanohly/AirTrail) · requested 2026-11-21 `unknown`
 - **Koito** — ListenBrainz-compatible scrobble application. Alternative to Last.fm [upstream](https://github.com/gabehf/koito) · requested 2026-11-21 `unknown`
 - **Thunderdome** — Outil de gestion de projet suivant la méthodologie agile. Cartographie des usages, planning poker... [upstream](https://github.com/StevenWeathers/thunderdome-planning-poker) · requested 2026-11-20 `unknown`
@@ -85,7 +93,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Webstudio** — Advanced website builder like Webflow or Framer with connected CMS capability. [upstream](https://github.com/webstudio-is/webstudio) · ★9,134 · requested 2025-12-18 · last release 2026-10-30 (4d gap) `regular`
 - **WikiSuite** — An integrated enterprise solution [upstream](https://gitlab.com/wikisuite) · requested 2023-09-25 · last commit 2026-08-29 `complex`
 
-## Communication (65)
+## Communication (63)
 
 - **AgentJ** — Antispam which asks the sender (or recipient) to validate the e-mail [upstream](https://github.com/Probesys/agentj) · ★34 · requested 2025-02-11 · last release 2026-10-22 (1d gap) `regular`
 - **AliasVault** — Privacy-first password and email alias manager. [upstream](https://github.com/aliasvault/aliasvault) · ★3,354 · requested 2026-01-08 · last release 2026-10-14 `regular`
@@ -107,11 +115,9 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **dmarcreportviewer** — DMARC and SMTP TLS report viewer [upstream](https://github.com/cry-inc/dmarc-report-viewer) · ★364 · requested 2025-07-08 · last release 2026-10-31 (9d gap) `easy`
 - **ejabberd** — XMPP server [upstream](https://github.com/processone/ejabberd) · ★6,749 · requested 2026-01-09 · last release 2026-09-30 (61d gap) `regular`
 - **erine.email** — Email alias software [upstream](https://gitlab.com/mdavranche/erine.email) · ★27 · requested 2023-09-25 · last commit 2026-10-30 `regular`
-- **Fluxer** — Discord clone [upstream](https://github.com/fluxerapp) · ★10,727 · requested 2026-07-06 · last release 2026-10-31 `regular`
 - **Forem** — Software for building communities. [upstream](https://github.com/forem/selfhost) · ★1,479 · requested 2023-09-25 · last commit 2026-03-06 `regular`
 - **gomuks** — A Matrix client written in Go. [upstream](https://github.com/gomuks/gomuks) · ★1,729 · requested 2026-06-02 · last release 2026-10-16 (30d gap) `complex`
 - **Greenlight** — A really simple end-user interface for your BigBlueButton server [upstream](https://github.com/bigbluebutton/greenlight) · ★850 · requested 2023-09-25 · last release 2026-09-09 `complex`
-- **Haven** — Discord alternative with all it's functionalities [upstream](https://github.com/ancsemi/Haven) · ★793 · requested 2026-08-19 · last release 2026-10-31 (1d gap) `regular`
 - **Inboxen** — A service that provides you with an infinite number of unique inboxes. [upstream](https://codeberg.org/Inboxen/Inboxen) · ★8 · requested 2025-02-04 · last commit 2026-09-27 `regular`
 - **Keila** — Newsletter campaigns and sign-up forms creation [upstream](https://github.com/pentacent/keila) · ★2,260 · requested 2025-01-24 · last release 2026-10-31 (2d gap) `regular`
 - **Kill the newsletter** — Convert email newsletters to RSS feeds [upstream](https://github.com/leafac/kill-the-newsletter.com) · requested 2023-09-25 · last release 2026-10-03 (4d gap) `regular`
@@ -535,4 +541,9 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-08 · 477 upstream entries · 0 new this run._
+## Dropped from upstream wishlist (2)
+
+- fluxer
+- haven
+
+_Last synced 2026-12-09 · 483 upstream entries · 8 new this run._
