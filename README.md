@@ -12,14 +12,14 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 ## To categorize
 
-- **cal.rs** — Scheduling that respects your stack. Connect CalDAV, Google Calendar, Microsoft 365 or Exchange. [upstream](https://github.com/olivierlambert/calrs) · requested 2026-12-09 `unknown`  `NEW`
-- **Sharry** — file sharing [upstream](https://github.com/eikek/sharry) · requested 2026-12-09 `unknown`  `NEW`
-- **inkweld** — collaborative writing platform for novelists & worldbuilders [upstream](https://github.com/bobbyquantum/inkweld) · requested 2026-12-09 `unknown`  `NEW`
-- **Matter(.js) Server** — Matter server based on Matter.js, needed for Matter support in Home Assistant [upstream](https://github.com/matter-js/matterjs-server) · requested 2026-12-09 `unknown`  `NEW`
-- **starling** — End-to-end encrypted location sharing [upstream]( https://gitlab.com/Munzzyy/starling) · requested 2026-12-09 `unknown`  `NEW`
-- **Haunt** — Static site generator giving authors the full ability to treat website as an expression. [upstream](https://git.dthompson.us/haunt) · requested 2026-12-09 `unknown`  `NEW`
-- **Netbox** — phpIPAM alternative [upstream](https://github.com/netbox-community/netbox) · requested 2026-12-09 `unknown`  `NEW`
-- **Kittygram** — A privacy-friendly frontend for Instagram [upstream](https://codeberg.org/irelephant/kittygram) · requested 2026-12-09 `unknown`  `NEW`
+- **cal.rs** — Scheduling that respects your stack. Connect CalDAV, Google Calendar, Microsoft 365 or Exchange. [upstream](https://github.com/olivierlambert/calrs) · requested 2026-12-09 `unknown`
+- **Sharry** — file sharing [upstream](https://github.com/eikek/sharry) · requested 2026-12-09 `unknown`
+- **inkweld** — collaborative writing platform for novelists & worldbuilders [upstream](https://github.com/bobbyquantum/inkweld) · requested 2026-12-09 `unknown`
+- **Matter(.js) Server** — Matter server based on Matter.js, needed for Matter support in Home Assistant [upstream](https://github.com/matter-js/matterjs-server) · requested 2026-12-09 `unknown`
+- **starling** — End-to-end encrypted location sharing [upstream]( https://gitlab.com/Munzzyy/starling) · requested 2026-12-09 `unknown`
+- **Haunt** — Static site generator giving authors the full ability to treat website as an expression. [upstream](https://git.dthompson.us/haunt) · requested 2026-12-09 `unknown`
+- **Netbox** — phpIPAM alternative [upstream](https://github.com/netbox-community/netbox) · requested 2026-12-09 `unknown`
+- **Kittygram** — A privacy-friendly frontend for Instagram [upstream](https://codeberg.org/irelephant/kittygram) · requested 2026-12-09 `unknown`
 - **AirTrail** — Personal flight tracking system [upstream](https://github.com/johanohly/AirTrail) · requested 2026-11-21 `unknown`
 - **Koito** — ListenBrainz-compatible scrobble application. Alternative to Last.fm [upstream](https://github.com/gabehf/koito) · requested 2026-11-21 `unknown`
 - **Thunderdome** — Outil de gestion de projet suivant la méthodologie agile. Cartographie des usages, planning poker... [upstream](https://github.com/StevenWeathers/thunderdome-planning-poker) · requested 2026-11-20 `unknown`
@@ -541,9 +541,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-## Dropped from upstream wishlist (2)
-
-- fluxer
-- haven
-
-_Last synced 2026-12-09 · 483 upstream entries · 8 new this run._
+_Last synced 2026-12-10 · 483 upstream entries · 0 new this run._
