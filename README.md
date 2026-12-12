@@ -12,6 +12,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 ## To categorize
 
+- **OpenThread Border Router** — A Thread border router. E.g. for Thread support in Home Assistant (through the Matter(.js) Server). [upstream](https://github.com/openthread/ot-br-posix) · requested 2026-12-12 `unknown`  `NEW`
 - **cal.rs** — Scheduling that respects your stack. Connect CalDAV, Google Calendar, Microsoft 365 or Exchange. [upstream](https://github.com/olivierlambert/calrs) · requested 2026-12-09 `unknown`
 - **Sharry** — file sharing [upstream](https://github.com/eikek/sharry) · requested 2026-12-09 `unknown`
 - **inkweld** — collaborative writing platform for novelists & worldbuilders [upstream](https://github.com/bobbyquantum/inkweld) · requested 2026-12-09 `unknown`
@@ -541,4 +542,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-11 · 483 upstream entries · 0 new this run._
+_Last synced 2026-12-12 · 484 upstream entries · 1 new this run._
