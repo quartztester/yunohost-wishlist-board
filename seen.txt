@@ -75,6 +75,7 @@ classicpress
 clearflask
 clicamap
 clipbucket
+clipcascade
 cloudtube
 cobalt
 commonplace
@@ -302,6 +303,7 @@ openhab
 openmeteo
 opensign
 openthread-border-router
+opentodo
 organizr
 ospreadsheet
 osrm

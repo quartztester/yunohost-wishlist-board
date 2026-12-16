@@ -12,6 +12,8 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 ## To categorize
 
+- **OpenTodo** — Plan your day without renting your to-do list. [upstream](https://github.com/OpenTodoApp/OpenTodo) · requested 2026-12-15 `unknown`  `NEW`
+- **ClipCascade** — Runs a central clipboard server to sync clipboard across devices. [upstream](https://github.com/Sathvik-Rao/ClipCascade) · requested 2026-12-15 `unknown`  `NEW`
 - **OpenThread Border Router** — A Thread border router. E.g. for Thread support in Home Assistant (through the Matter(.js) Server). [upstream](https://github.com/openthread/ot-br-posix) · requested 2026-12-12 `unknown`
 - **cal.rs** — Scheduling that respects your stack. Connect CalDAV, Google Calendar, Microsoft 365 or Exchange. [upstream](https://github.com/olivierlambert/calrs) · requested 2026-12-09 `unknown`
 - **Sharry** — file sharing [upstream](https://github.com/eikek/sharry) · requested 2026-12-09 `unknown`
@@ -66,7 +68,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **EmDash** — A CMS based on Astro; Ideal for MicroSites and Blogging. A WordPress Alternative [upstream](https://github.com/emdash-cms/emdash) · ★14,075 · requested 2026-08-11 · last release 2026-10-29 `regular`
 - **Federated wiki** — Farm for fedwiki sites [upstream](https://github.com/fedwiki/wiki-server) · ★157 · requested 2023-09-25 · last commit 2026-10-06 `regular`
 - **Gatsby** — Build blazing fast, modern apps and websites with React [upstream](https://github.com/gatsbyjs/gatsby) · ★55,922 · requested 2023-09-25 · last release 2026-02-10 (14d gap) `regular`
-- **GoatCounter** — privacy-friendly web analytics [upstream](https://github.com/arp242/goatcounter) · ★6,126 · requested 2023-09-25 · last release 2025-12-15 (189d gap) `easy`
+- **GoatCounter** — privacy-friendly web analytics [upstream](https://github.com/arp242/goatcounter) · ★6,126 · requested 2023-09-25 · last release 2025-12-15 (189d gap) `slow-releases` `easy`
 - **Gollum** — A simple Git-powered wiki [upstream](https://github.com/gollum/gollum) · ★14,337 · requested 2023-09-25 · last release 2024-12-23 (151d gap) `slow-releases` `regular`
 - **Gumroad** — E-commerce platform that enables creators to sell products directly to consumers [upstream](https://github.com/antiwork/gumroad) · ★10,066 · requested 2025-06-06 · last release 2026-10-31 `regular`
 - **Hexo** — A fast, simple & powerful blog framework, powered by Node.js. [upstream](https://github.com/hexojs/hexo) · ★41,783 · requested 2023-09-25 · last release 2026-05-06 (187d gap) `regular`
@@ -542,4 +544,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-15 · 484 upstream entries · 0 new this run._
+_Last synced 2026-12-16 · 486 upstream entries · 2 new this run._
