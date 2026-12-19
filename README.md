@@ -291,10 +291,9 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Zaibu** — App permettant de noter vos dégustations de breuvages (actuellement bières et vins principalement). [upstream](https://codeberg.org/nanawel/zaibu) · ★1 · requested 2025-02-20 · last commit 2026-06-09 `regular`
 - **Zammad** — Helpdesk/customer support system [upstream](https://github.com/zammad/zammad) · ★6,060 · requested 2023-09-25 · last commit 2026-10-30 `regular`
 
-## Small utilities (42)
+## Small utilities (41)
 
 - **4get** — Proxy search engine [upstream](https://git.lolcat.ca/lolcat/4get) · ★2 · requested 2025-08-23 · last commit 2026-10-31 `regular`
-- **AnonymousOverflow** — It allows you to view StackOverflow threads. A frontend. [upstream](https://github.com/httpjamesm/AnonymousOverflow) · requested 2026-03-31 · last release 2026-08-25 (9d gap) `regular`
 - **AptCacher NG** — A caching proxy for Debian-based (and others) packages [upstream](https://salsa.debian.org/blade/apt-cacher-ng/-/tree/debian/sid) · requested 2026-07-23 · last commit 2026-10-11 `regular`
 - **Armbian Hastebin** — Pastebin server with ANSI color rendering. (Go rewrite of Hastebin ANSI.) [upstream](https://github.com/armbian/hastebin-ansi) · ★6 · requested 2026-10-29 · last commit 2026-09-14 `easy`
 - **CheckUp** — Distributed, lock-free, self-hosted health checks and status pages [upstream](https://github.com/sourcegraph/checkup) · ★3,462 · requested 2023-09-25 · last release 2017-07-28 (358d gap) `dormant` `easy`
@@ -544,4 +543,8 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-18 · 486 upstream entries · 0 new this run._
+## Dropped from upstream wishlist (1)
+
+- anonymousoverflow
+
+_Last synced 2026-12-19 · 485 upstream entries · 0 new this run._
