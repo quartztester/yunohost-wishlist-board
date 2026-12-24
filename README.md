@@ -69,7 +69,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Federated wiki** — Farm for fedwiki sites [upstream](https://github.com/fedwiki/wiki-server) · ★157 · requested 2023-09-25 · last commit 2026-10-06 `regular`
 - **Gatsby** — Build blazing fast, modern apps and websites with React [upstream](https://github.com/gatsbyjs/gatsby) · ★55,922 · requested 2023-09-25 · last release 2026-02-10 (14d gap) `regular`
 - **GoatCounter** — privacy-friendly web analytics [upstream](https://github.com/arp242/goatcounter) · ★6,126 · requested 2023-09-25 · last release 2025-12-15 (189d gap) `slow-releases` `easy`
-- **Gollum** — A simple Git-powered wiki [upstream](https://github.com/gollum/gollum) · ★14,337 · requested 2023-09-25 · last release 2024-12-23 (151d gap) `slow-releases` `regular`
+- **Gollum** — A simple Git-powered wiki [upstream](https://github.com/gollum/gollum) · ★14,337 · requested 2023-09-25 · last release 2024-12-23 (151d gap) `quiet` `regular`
 - **Gumroad** — E-commerce platform that enables creators to sell products directly to consumers [upstream](https://github.com/antiwork/gumroad) · ★10,066 · requested 2025-06-06 · last release 2026-10-31 `regular`
 - **Hexo** — A fast, simple & powerful blog framework, powered by Node.js. [upstream](https://github.com/hexojs/hexo) · ★41,783 · requested 2023-09-25 · last release 2026-05-06 (187d gap) `regular`
 - **Ibis** — Federated wiki using ActivityPub. [upstream](https://github.com/Nutomic/ibis) · ★314 · requested 2026-03-02 · last release 2026-10-01 (162d gap) `easy`
@@ -291,7 +291,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Zaibu** — App permettant de noter vos dégustations de breuvages (actuellement bières et vins principalement). [upstream](https://codeberg.org/nanawel/zaibu) · ★1 · requested 2025-02-20 · last commit 2026-06-09 `regular`
 - **Zammad** — Helpdesk/customer support system [upstream](https://github.com/zammad/zammad) · ★6,060 · requested 2023-09-25 · last commit 2026-10-30 `regular`
 
-## Small utilities (41)
+## Small utilities (40)
 
 - **4get** — Proxy search engine [upstream](https://git.lolcat.ca/lolcat/4get) · ★2 · requested 2025-08-23 · last commit 2026-10-31 `regular`
 - **AptCacher NG** — A caching proxy for Debian-based (and others) packages [upstream](https://salsa.debian.org/blade/apt-cacher-ng/-/tree/debian/sid) · requested 2026-07-23 · last commit 2026-10-11 `regular`
@@ -307,7 +307,6 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **fdroidserver** — A tool for creating a custom Android F-Droid repository to manage builds, indexes, [...] [upstream](https://gitlab.com/fdroid/fdroidserver) · ★447 · requested 2025-01-24 · last commit 2026-10-30 `regular`
 - **FlareSolverr** — Proxy server to bypass Cloudflare protection [upstream](https://github.com/FlareSolverr/FlareSolverr) · ★16,093 · requested 2023-09-25 · last release 2026-09-12 (108d gap) `regular`
 - **Framaestro_hub** — Online service aggregator hub [upstream](https://github.com/mozilla/togetherjs) · requested 2023-09-25 · last commit 2026-07-14 `regular`
-- **Freetar** — Alternative frontend to ultimate-guitar.com (like Invidious but only for Ultimate Guitar). [upstream](https://github.com/kmille/freetar) · ★788 · requested 2025-09-25 · last commit 2026-09-25 `easy`
 - **GoGoCarto** — Possibly multi-instanced collaborative maps hosting and tools. [upstream](https://gitlab.com/Seballot/gogocarto) · ★38 · requested 2024-01-29 · last release 2017-01-16 `dormant` `regular`
 - **Hauk** — Realtime location sharing [upstream](https://github.com/bilde2910/Hauk) · ★944 · requested 2023-11-24 · last release 2026-10-21 (20d gap) `regular`
 - **Heimdall** — Application dashboard and launcher [upstream](https://github.com/linuxserver/Heimdall) · ★9,381 · requested 2024-01-26 · last release 2026-10-29 (54d gap) `regular`
@@ -543,4 +542,8 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-23 · 485 upstream entries · 0 new this run._
+## Dropped from upstream wishlist (1)
+
+- freetar
+
+_Last synced 2026-12-24 · 484 upstream entries · 0 new this run._

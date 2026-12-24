@@ -142,7 +142,6 @@ fossil
 fractale
 framaestro-hub
 framamemes
-freetar
 frigate
 fx
 gathio
