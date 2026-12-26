@@ -248,7 +248,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Ferdium Server** — Ferdium server allows you to manage the data yourself and add your own recipes. [upstream](https://github.com/ferdium/ferdium-server) · ★301 · requested 2025-02-11 · last commit 2026-10-23 `regular`
 - **flopEDT** — Outil de création et de gestion d’emplois du temps [upstream](https://framagit.org/flopedt/FlOpEDT) · requested 2024-11-10 · last release 2024-01-11 (176d gap) `quiet` `regular`
 - **Geeftlist** — Collaborative gift list management [upstream](https://codeberg.org/nanawel/geeftlist) · ★4 · requested 2024-08-17 · last commit 2026-10-23 `regular`
-- **Geneweb** — Genealogy in a web interface [upstream](https://github.com/geneweb/geneweb) · ★408 · requested 2023-09-25 · last release 2025-12-25 (616d gap) `regular`
+- **Geneweb** — Genealogy in a web interface [upstream](https://github.com/geneweb/geneweb) · ★408 · requested 2023-09-25 · last release 2025-12-25 (616d gap) `slow-releases` `regular`
 - **Gramps Web** — Collaborative genealogy, based on and interoperable with Gramps. [upstream](https://github.com/gramps-project/Gramps.js) · requested 2023-12-27 · last release 2026-10-31 (11d gap) `regular`
 - **Horilla** — Human Resource Management System designed to streamline HR processes and enhance organizational efficiency [upstream](https://github.com/horilla-opensource/horilla.git) · requested 2025-05-28 · last release 2026-10-21 (25d gap) `regular`
 - **InvenTree** — Inventory management system using Django/python with a nice interface. [upstream](https://github.com/inventree/inventree) · ★7,779 · requested 2023-11-20 · last release 2026-10-27 `regular`
@@ -339,7 +339,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **BiblioGenius** — Scan and organize your books. Lend and borrow with the people you trust. [upstream](https://codeberg.org/bibliogenius) · requested 2026-09-04 `unknown` `regular`
 - **Feedbin** — Simple, fast and nice looking RSS reader [upstream](https://github.com/feedbin/feedbin) · ★3,782 · requested 2023-10-29 · last commit 2026-10-17 `regular`
 - **Grimmory** — An independent community fork of Booklore. [upstream](https://github.com/grimmory-tools/grimmory) · ★4,637 · requested 2026-05-02 · last release 2026-09-21 (5d gap) `regular`
-- **KindleEar** — Generate EPUB/MOBI from RSS and send it to Kindle/E-readers on a schedule basis. [upstream](https://github.com/cdhigh/KindleEar) · ★2,882 · requested 2025-01-19 · last release 2024-12-25 (36d gap) `slow-releases` `regular`
+- **KindleEar** — Generate EPUB/MOBI from RSS and send it to Kindle/E-readers on a schedule basis. [upstream](https://github.com/cdhigh/KindleEar) · ★2,882 · requested 2025-01-19 · last release 2024-12-25 (36d gap) `quiet` `regular`
 - **Koha** — Library system [upstream](https://git.koha-community.org/Koha-community/Koha) · ★8 · requested 2023-09-25 · last commit 2026-10-30 `regular`
 - **Librum** — Read and manage your e-books on any device. [upstream](https://github.com/Librum-Reader/Librum) · ★5,319 · requested 2023-11-07 · last release 2024-03-29 (29d gap) `quiet` `easy`
 - **linkhut** — social bookmarking that expose rss feeds per tag or combination of tags [upstream](https://sr.ht/~mlb/linkhut/) · requested 2026-03-07 `unknown` `regular`
@@ -542,4 +542,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-25 · 484 upstream entries · 0 new this run._
+_Last synced 2026-12-26 · 484 upstream entries · 0 new this run._
