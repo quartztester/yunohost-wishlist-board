@@ -192,7 +192,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Hi.Events** — event management and ticket selling platform. Perfect for concerts, conferences, and everything in b [upstream](https://github.com/HiEventsDev/hi.events) · ★4,103 · requested 2025-04-20 · last release 2026-10-24 `regular`
 - **Huly** — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) [upstream](https://github.com/hcengineering/huly-selfhost) · ★3,582 · requested 2025-03-02 · last commit 2026-09-29 `easy`
 - **Inginious** — Secure and automated exercises assessment platform using your own tests, an can interface with your existing LMS. [upstream](https://github.com/UCL-INGI/INGInious) · requested 2023-09-25 · last release 2026-10-30 (67d gap) `complex`
-- **Look Scanned** — A pure frontend site that makes your PDFs look scanned [upstream](https://github.com/lookscanned/lookscanned.io) · ★3,601 · requested 2025-11-22 · last commit 2024-12-27 `slow-releases` `regular`
+- **Look Scanned** — A pure frontend site that makes your PDFs look scanned [upstream](https://github.com/lookscanned/lookscanned.io) · ★3,601 · requested 2025-11-22 · last commit 2024-12-27 `quiet` `regular`
 - **Mayan-EDMS** — Document management system [upstream](https://gitlab.com/mayan-edms/mayan-edms) · ★682 · requested 2023-11-19 · last commit 2026-10-25 `regular`
 - **My Idlers** — Display, organize and store information about your servers, domains and miscellaneous services [upstream](https://github.com/cp6/my-idlers) · ★400 · requested 2024-12-03 · last release 2026-02-02 (400d gap) `regular`
 - **Nebula** — Scalable overlay networking tool with a focus on performance, simplicity and security. [upstream](https://github.com/slackhq/nebula) · ★18,492 · requested 2023-09-25 · last release 2026-10-29 (37d gap) `easy`
@@ -542,4 +542,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-27 · 484 upstream entries · 0 new this run._
+_Last synced 2026-12-28 · 484 upstream entries · 0 new this run._
