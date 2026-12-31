@@ -12,8 +12,8 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 ## To categorize
 
-- **Sable** — Next generation matrix client. Supports: pronouns in bio, custom emoji, setting synchronisation, etc [upstream](https://git.sable.moe/SableClient/sable-next) · requested 2026-12-30 `unknown`  `NEW`
-- **gpx.studio** — online GPX file editor [upstream](https://github.com/gpxstudio/gpx.studio) · requested 2026-12-30 `unknown`  `NEW`
+- **Sable** — Next generation matrix client. Supports: pronouns in bio, custom emoji, setting synchronisation, etc [upstream](https://git.sable.moe/SableClient/sable-next) · requested 2026-12-30 `unknown`
+- **gpx.studio** — online GPX file editor [upstream](https://github.com/gpxstudio/gpx.studio) · requested 2026-12-30 `unknown`
 - **OpenTodo** — Plan your day without renting your to-do list. [upstream](https://github.com/OpenTodoApp/OpenTodo) · requested 2026-12-15 `unknown`
 - **ClipCascade** — Runs a central clipboard server to sync clipboard across devices. [upstream](https://github.com/Sathvik-Rao/ClipCascade) · requested 2026-12-15 `unknown`
 - **OpenThread Border Router** — A Thread border router. E.g. for Thread support in Home Assistant (through the Matter(.js) Server). [upstream](https://github.com/openthread/ot-br-posix) · requested 2026-12-12 `unknown`
@@ -418,7 +418,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Yolo jukebox** — comeoninternet.ogg [upstream](https://framagit.org/framasoft/fun/yolo-cowboy) · requested 2024-05-14 · last commit 2020-07-29 `dormant` `regular`
 - **your_spotify** — Spotify tracking dashboard [upstream](https://github.com/Yooooomi/your_spotify) · ★4,617 · requested 2023-09-25 · last release 2026-05-24 (54d gap) `regular`
 
-## Social media (19)
+## Social media (20)
 
 - **Analytodon** — Analytics for your mastodon accounts [upstream](https://github.com/blazer82/analytodon) · ★26 · requested 2025-11-22 · last release 2026-10-19 (167d gap) `regular`
 - **Commonplace** — Link collection manager for the open social web. Organise links by topic, invite co [upstream](https://framagit.org/dynamicskillset/commonplace) · requested 2026-04-08 · last release 2026-04-23 `regular`
@@ -439,6 +439,7 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 - **Ticker** — Publish ticket on several website or some social media accounts [upstream](https://github.com/systemli/ticker) · ★31 · requested 2026-01-07 · last release 2026-10-29 (28d gap) `easy`
 - **tootgroup** — fediverse bot that re-toots content of a group of accounts on its own account [upstream](https://github.com/oe4dns/tootgroup.py) · ★23 · requested 2024-07-12 · last release 2024-10-11 `quiet` `regular`
 - **Vernissage** — Flickr like pour le fédiverse [upstream](https://github.com/VernissageApp/VernissageServer) · ★73 · requested 2025-03-11 · last release 2026-10-14 (43d gap) `regular`
+- **Wafrn** — A social media website similar to Tumblr. Social-oriented blogging with tags and quote replies. [upstream](https://codeberg.org/wafrn/wafrn) · ★284 · requested 2025-04-14 · last release 2025-08-13 `slow-releases` `regular`
 
 ## Games (15)
 
@@ -544,4 +545,4 @@ Stability tags (age of latest release, or latest commit where a forge has no rel
 
 - **Neko** — Browser dans un browser. Permet de naviguer sur internet depuis le serveur yunohost [upstream](https://github.com/m1k1o/neko) · ★22,575 · requested 2025-05-28 · last release 2026-10-15 (15d gap) `easy`
 
-_Last synced 2026-12-30 · 486 upstream entries · 2 new this run._
+_Last synced 2026-12-31 · 487 upstream entries · 1 new this run._
